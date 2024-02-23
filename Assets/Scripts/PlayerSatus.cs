@@ -8,13 +8,17 @@ public class PlayerSatus : MonoBehaviour
     public float cadence;
     public Transform canonEnd;
 
+    [SerializeField] public int canonStartDmg;
+    [SerializeField] public float canonStartKnockBack;
+
     private float timer;
     
     // Start is called before the first frame update
     void Start()
     {
-        canon = new NormalCanon(canonEnd);
+        canon = new NormalCanon(canonEnd, canonStartDmg, canonStartKnockBack);
         timer = 0;
+
     }
 
     // Update is called once per frame

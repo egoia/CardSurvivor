@@ -5,27 +5,63 @@ using UnityEngine;
 public class EnemyMovement : MonoBehaviour
 {
     GameObject player;
-    public float speed;
-    private Vector3 RotateTarget;
+    public float maxSpeed;
+    private Vector3 target;
+    private Rigidbody2D rb2d;
+    public float accelerationRate;
+
+    public float knockBackResistance;
+    public float knockBackTime;
+    private bool isKnockBack;
+    private float knockBackTimer;
 
     // Start is called before the first frame update
     void Start()
     {
+        isKnockBack = false;
         player = GameObject.FindGameObjectWithTag("Player");
+        rb2d= GetComponent<Rigidbody2D>(); 
     }
 
     // Update is called once per frame
     void Update()
     {
         //get the direction
-        RotateTarget = new Vector2(player.transform.position.x - this.transform.position.x,player.transform.position.y - this.transform.position.y);
-        RotateTarget.Normalize();
+        target = new Vector2(player.transform.position.x - this.transform.position.x,player.transform.position.y - this.transform.position.y);
+        target.Normalize();
 
     }
 
     private void FixedUpdate()
     {
-        this.transform.position = Vector2.MoveTowards(this.transform.position, player.transform.position, speed*Time.deltaTime);
-        this.transform.up = RotateTarget;
+        /*if (isKnockBack)
+        {
+            knockBackTimer += Time.deltaTime;
+            if (knockBackTimer >= knockBackTime)
+            {
+                isKnockBack= false;
+                knockBackTimer = 0;
+            } 
+        }
+        else
+        {*/
+            Vector2 speedDiff = new Vector2(maxSpeed*target.x,maxSpeed*target.y)-rb2d.velocity;
+            rb2d.AddForce(speedDiff * accelerationRate,ForceMode2D.Force);
+            //this.transform.position = Vector2.MoveTowards(this.transform.position, player.transform.position, speed*Time.deltaTime);
+
+        /*}*/
+
+        this.transform.up = target;
+    }
+
+
+    public void knockback(Vector2 knockbackPush)
+    {
+        if (!isKnockBack) {
+            isKnockBack = true;
+            Vector2 knockbackForce = knockbackPush-(Vector2)target*(knockBackResistance*-1);
+            rb2d.AddForce(knockbackForce, ForceMode2D.Impulse); }
+            isKnockBack = false;
+       
     }
 }

@@ -102,7 +102,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 12a8fc99e56496645a4896ec68848d11, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  speed: 1.2
+  maxSpeed: 1.75
+  accelerationRate: 8
+  knockBackResistance: 1
+  knockBackTime: 0.6
 --- !u!111 &3582985909302548802
 Animation:
   m_ObjectHideFlags: 0
@@ -188,5 +191,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dae607cad1b21ec42b4ccc89505400b0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  healthPoint: 0
+  healthPoint: 5
   group: {fileID: 0}

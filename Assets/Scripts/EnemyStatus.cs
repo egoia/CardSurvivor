@@ -16,7 +16,15 @@ public class EnemyStatus : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
+        if (healthPoint <= 0)
+        {
+            destroy();
+        }
+    }
+
+    public void takeDamage(int dmg)
+    {
+        this.healthPoint -= dmg;
     }
 
     public void setGroupParent(EnemyGroupScriptableObject group)
@@ -30,6 +38,6 @@ public class EnemyStatus : MonoBehaviour
         //despawn
         this.group.substractEnemy(gameObject);
         EnemySpawn.enemies.Remove(gameObject);
-
+        Destroy(gameObject);
     }
 }

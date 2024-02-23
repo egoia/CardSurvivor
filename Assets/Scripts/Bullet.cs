@@ -7,6 +7,9 @@ public class Bullet : MonoBehaviour
     public float bulletSpeed;
     private Vector3 bulletDir;
 
+    private int damage;
+    private float knockBack;
+
     // Start is called before the first frame update
     void Start()
     {
@@ -21,4 +24,25 @@ public class Bullet : MonoBehaviour
     {
         
     }
+
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.gameObject.tag == "Enemy")
+        {
+            collision.gameObject.GetComponent<EnemyStatus>().takeDamage(this.damage);
+            collision.gameObject.GetComponent<EnemyMovement>().knockback(bulletDir*knockBack);
+            Destroy(gameObject);
+        }
+    }
+
+    public void setDamage(int damage)
+    {
+        this.damage = damage;
+    }
+
+    public void setKnockBack(float kockBack)
+    {
+        this.knockBack = kockBack;
+    }
 }
+
