@@ -13,7 +13,7 @@ public class Bullet : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-        bulletDir = GameObject.Find("Canon").transform.up*-1;
+        bulletDir = GameObject.Find("Canon").transform.up;
         gameObject.GetComponent<Rigidbody2D>().velocity += (Vector2)bulletDir*bulletSpeed;
         transform.up=bulletDir;
 

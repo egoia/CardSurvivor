@@ -18,7 +18,7 @@ public class EnemyStatus : MonoBehaviour
     {
         if (healthPoint <= 0)
         {
-            destroy();
+            Destroy(gameObject);
         }
     }
 
@@ -33,11 +33,10 @@ public class EnemyStatus : MonoBehaviour
         healthPoint += group.bonusHealthPoint;
     }
 
-    public void destroy()
+
+    private void OnDestroy()
     {
-        //despawn
         this.group.substractEnemy(gameObject);
         EnemySpawn.enemies.Remove(gameObject);
-        Destroy(gameObject);
     }
 }

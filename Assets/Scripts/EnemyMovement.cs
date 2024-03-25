@@ -12,13 +12,13 @@ public class EnemyMovement : MonoBehaviour
 
     public float knockBackResistance;
     public float knockBackTime;
-    private bool isKnockBack;
-    private float knockBackTimer;
+    //private bool isKnockBack;
+    //private float knockBackTimer;
 
     // Start is called before the first frame update
     void Start()
     {
-        isKnockBack = false;
+        //isKnockBack = false;
         player = GameObject.FindGameObjectWithTag("Player");
         rb2d= GetComponent<Rigidbody2D>(); 
     }
@@ -57,11 +57,11 @@ public class EnemyMovement : MonoBehaviour
 
     public void knockback(Vector2 knockbackPush)
     {
-        if (!isKnockBack) {
-            isKnockBack = true;
-            Vector2 knockbackForce = knockbackPush-(Vector2)target*(knockBackResistance*-1);
-            rb2d.AddForce(knockbackForce, ForceMode2D.Impulse); }
-            isKnockBack = false;
+        //if (!isKnockBack) {
+           // isKnockBack = true;
+        Vector2 knockbackForce = knockbackPush-(Vector2)target*(knockBackResistance*-1);
+        if (knockbackForce.x > 0 && knockbackForce.y >0) rb2d.AddForce(knockbackForce, ForceMode2D.Impulse); 
+          //  isKnockBack = false;}
        
     }
 }

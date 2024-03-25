@@ -1,0 +1,112 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: SpriteAtlas
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 0
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings:
+    - serializedVersion: 3
+      m_BuildTarget: DefaultTexturePlatform
+      m_MaxTextureSize: 32
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 4
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    packingSettings:
+      serializedVersion: 2
+      padding: 4
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 1
+      enableTightPacking: 1
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: -8328923581568760697, guid: 44a5d2ef859355d4688119a60ad106a8, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 5803707405504081545, guid: 44a5d2ef859355d4688119a60ad106a8, type: 3}
+  - {fileID: -2733686243650970707, guid: 44a5d2ef859355d4688119a60ad106a8, type: 3}
+  - {fileID: -70807635078558875, guid: 44a5d2ef859355d4688119a60ad106a8, type: 3}
+  - {fileID: -952685387151244242, guid: 44a5d2ef859355d4688119a60ad106a8, type: 3}
+  - {fileID: -7396997702565066797, guid: 44a5d2ef859355d4688119a60ad106a8, type: 3}
+  - {fileID: -2420416598979792364, guid: 44a5d2ef859355d4688119a60ad106a8, type: 3}
+  - {fileID: 1942786754012077967, guid: 44a5d2ef859355d4688119a60ad106a8, type: 3}
+  - {fileID: 559806175134456960, guid: 44a5d2ef859355d4688119a60ad106a8, type: 3}
+  - {fileID: -9186132979352236478, guid: 44a5d2ef859355d4688119a60ad106a8, type: 3}
+  - {fileID: 8944594685002609170, guid: 44a5d2ef859355d4688119a60ad106a8, type: 3}
+  - {fileID: -8249054317715214511, guid: 44a5d2ef859355d4688119a60ad106a8, type: 3}
+  - {fileID: 3146502753860362324, guid: 44a5d2ef859355d4688119a60ad106a8, type: 3}
+  - {fileID: -6878042110282129596, guid: 44a5d2ef859355d4688119a60ad106a8, type: 3}
+  - {fileID: 3114389561917128749, guid: 44a5d2ef859355d4688119a60ad106a8, type: 3}
+  - {fileID: 1878409881943876784, guid: 44a5d2ef859355d4688119a60ad106a8, type: 3}
+  - {fileID: 9143553924432835193, guid: 44a5d2ef859355d4688119a60ad106a8, type: 3}
+  - {fileID: -1717683397073517850, guid: 44a5d2ef859355d4688119a60ad106a8, type: 3}
+  - {fileID: -177714376948445015, guid: 44a5d2ef859355d4688119a60ad106a8, type: 3}
+  - {fileID: 4266121319115595635, guid: 44a5d2ef859355d4688119a60ad106a8, type: 3}
+  - {fileID: 3102887089507008504, guid: 44a5d2ef859355d4688119a60ad106a8, type: 3}
+  - {fileID: 2095296079602441528, guid: 44a5d2ef859355d4688119a60ad106a8, type: 3}
+  - {fileID: 5459098478423724403, guid: 44a5d2ef859355d4688119a60ad106a8, type: 3}
+  - {fileID: -8853012129963228371, guid: 44a5d2ef859355d4688119a60ad106a8, type: 3}
+  - {fileID: 8949203813885137728, guid: 44a5d2ef859355d4688119a60ad106a8, type: 3}
+  - {fileID: 3138643682411603819, guid: 44a5d2ef859355d4688119a60ad106a8, type: 3}
+  - {fileID: -1638721382282623777, guid: 44a5d2ef859355d4688119a60ad106a8, type: 3}
+  - {fileID: 3810954642899300716, guid: 44a5d2ef859355d4688119a60ad106a8, type: 3}
+  - {fileID: 1678325097325433806, guid: 44a5d2ef859355d4688119a60ad106a8, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - SurvivorAssets_23
+  - SurvivorAssets_22
+  - SurvivorAssets_21
+  - SurvivorAssets_20
+  - SurvivorAssets_27
+  - SurvivorAssets_26
+  - SurvivorAssets_25
+  - SurvivorAssets_24
+  - SurvivorAssets_16
+  - SurvivorAssets_17
+  - SurvivorAssets_14
+  - SurvivorAssets_15
+  - SurvivorAssets_12
+  - SurvivorAssets_13
+  - SurvivorAssets_10
+  - SurvivorAssets_11
+  - SurvivorAssets_3
+  - SurvivorAssets_2
+  - SurvivorAssets_18
+  - SurvivorAssets_1
+  - SurvivorAssets_19
+  - SurvivorAssets_0
+  - SurvivorAssets_7
+  - SurvivorAssets_6
+  - SurvivorAssets_5
+  - SurvivorAssets_4
+  - SurvivorAssets_9
+  - SurvivorAssets_8
+  m_RenderDataMap: {}
+  m_Tag: SpriteAtlas
+  m_IsVariant: 0
