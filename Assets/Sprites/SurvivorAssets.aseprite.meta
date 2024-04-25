@@ -182,7 +182,7 @@ ScriptedImporter:
     uvTransform: {x: 0, y: 0}
   - name: SurvivorAssets_2
     originalName: 
-    pivot: {x: 0.50726163, y: 0.34030914}
+    pivot: {x: 0.5, y: 0.35}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     rect:
@@ -602,8 +602,8 @@ ScriptedImporter:
     uvTransform: {x: 0, y: 0}
   - name: SurvivorAssets_23
     originalName: 
-    pivot: {x: 0.5, y: 0.5}
-    alignment: 0
+    pivot: {x: 0.5, y: 0.37307692}
+    alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     rect:
       serializedVersion: 2
@@ -622,8 +622,8 @@ ScriptedImporter:
     uvTransform: {x: 0, y: 0}
   - name: SurvivorAssets_24
     originalName: 
-    pivot: {x: 0.5, y: 0.5}
-    alignment: 0
+    pivot: {x: 0.5, y: 0.38214284}
+    alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     rect:
       serializedVersion: 2
@@ -642,8 +642,8 @@ ScriptedImporter:
     uvTransform: {x: 0, y: 0}
   - name: SurvivorAssets_25
     originalName: 
-    pivot: {x: 0.5, y: 0.5}
-    alignment: 0
+    pivot: {x: 0.5, y: 0.37307692}
+    alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     rect:
       serializedVersion: 2

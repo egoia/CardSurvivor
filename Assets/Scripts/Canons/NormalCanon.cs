@@ -17,6 +17,7 @@ public class NormalCanon : Canon
 
     override public void shoot()
     {
+        GameObject.Find("Canon").GetComponent<Animator>().Play("normalCanonShoot");
         GameObject bullet = GameObject.Instantiate(bulletPrefab, canonEnd.position, Quaternion.identity);
         bullet.GetComponent<Bullet>().setDamage(degats);
         bullet.GetComponent<Bullet>().setKnockBack(knockback);

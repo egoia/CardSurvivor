@@ -12,8 +12,8 @@ public class EnemyMovement : MonoBehaviour
 
     public float knockBackResistance;
     public float knockBackTime;
-    //private bool isKnockBack;
-    //private float knockBackTimer;
+    private bool isKnockBack;
+    private float knockBackTimer;
 
     // Start is called before the first frame update
     void Start()
@@ -34,7 +34,7 @@ public class EnemyMovement : MonoBehaviour
 
     private void FixedUpdate()
     {
-        /*if (isKnockBack)
+        if (isKnockBack)
         {
             knockBackTimer += Time.deltaTime;
             if (knockBackTimer >= knockBackTime)
@@ -44,12 +44,12 @@ public class EnemyMovement : MonoBehaviour
             } 
         }
         else
-        {*/
+        {
             Vector2 speedDiff = new Vector2(maxSpeed*target.x,maxSpeed*target.y)-rb2d.velocity;
             rb2d.AddForce(speedDiff * accelerationRate,ForceMode2D.Force);
             //this.transform.position = Vector2.MoveTowards(this.transform.position, player.transform.position, speed*Time.deltaTime);
 
-        /*}*/
+        }
 
         this.transform.up = target;
     }
@@ -57,11 +57,17 @@ public class EnemyMovement : MonoBehaviour
 
     public void knockback(Vector2 knockbackPush)
     {
-        //if (!isKnockBack) {
-           // isKnockBack = true;
-        Vector2 knockbackForce = knockbackPush-(Vector2)target*(knockBackResistance*-1);
-        if (knockbackForce.x > 0 && knockbackForce.y >0) rb2d.AddForce(knockbackForce, ForceMode2D.Impulse); 
-          //  isKnockBack = false;}
+        if (!isKnockBack) {
+            isKnockBack = true;
+            if (knockBackResistance > knockbackPush.magnitude) // si la resistance est plus grande que la force il n'y a pas de knockback
+            {
+                isKnockBack = false;
+                return;
+            }
+            //on normalize car vecteur pas toujours normalisé
+            Vector2 knockbackForce = knockbackPush-(Vector2)target.normalized*(knockBackResistance*-1);
+            rb2d.AddForce(knockbackForce, ForceMode2D.Impulse); 
+        }
        
     }
 }

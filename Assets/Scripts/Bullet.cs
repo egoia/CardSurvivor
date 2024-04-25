@@ -17,6 +17,7 @@ public class Bullet : MonoBehaviour
         gameObject.GetComponent<Rigidbody2D>().velocity += (Vector2)bulletDir*bulletSpeed;
         transform.up=bulletDir;
 
+
     }
 
     // Update is called once per frame

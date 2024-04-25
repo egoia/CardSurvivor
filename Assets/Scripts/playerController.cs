@@ -44,6 +44,8 @@ public class playerController : MonoBehaviour
 
         moveInput = moveTarget != Vector3.zero;
 
+        gameObject.GetComponent<Animator>().SetBool("moving", moveInput);
+
         //are we accelerating or decelerating
         accelRate = moveInput  ? accelerationValue: decelerationValue;
 

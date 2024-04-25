@@ -177,7 +177,7 @@ Camera:
   far clip plane: 1000
   field of view: 60
   orthographic: 1
-  orthographic size: 3
+  orthographic size: 4
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -280,6 +280,7 @@ GameObject:
   - component: {fileID: 900216397}
   - component: {fileID: 900216398}
   - component: {fileID: 900216400}
+  - component: {fileID: 900216401}
   m_Layer: 6
   m_Name: Canon
   m_TagString: Untagged
@@ -367,6 +368,27 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ba8f7f31efaf4034bb6b411e55966b07, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!95 &900216401
+Animator:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 900216396}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 2545dd32df38b3840a63036731662685, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &963051521
 GameObject:
   m_ObjectHideFlags: 0
@@ -412,6 +434,7 @@ GameObject:
   - component: {fileID: 1243270069}
   - component: {fileID: 1243270073}
   - component: {fileID: 1243270074}
+  - component: {fileID: 1243270075}
   m_Layer: 6
   m_Name: Player
   m_TagString: Player
@@ -546,7 +569,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8844f052835aaa24a870ad17e0772332, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  maxSpeed: 1.5
+  maxSpeed: 3
   accelerationValue: 20
   decelerationValue: 5
 --- !u!114 &1243270074
@@ -561,10 +584,31 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: aad0e17064168454bbd8c44478ebda0b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  cadence: 0.9
+  cadence: 0.45
   canonEnd: {fileID: 963051522}
   canonStartDmg: 2
-  canonStartKnockBack: 0
+  canonStartKnockBack: 2.1
+--- !u!95 &1243270075
+Animator:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1243270068}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 6848b6df38d9cf7488f957466b86b6e1, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1250898218
 GameObject:
   m_ObjectHideFlags: 0

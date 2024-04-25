@@ -102,10 +102,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 12a8fc99e56496645a4896ec68848d11, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  maxSpeed: 1
+  maxSpeed: 2
   accelerationRate: 8
   knockBackResistance: 1
-  knockBackTime: 0.6
+  knockBackTime: 0.2
 --- !u!111 &3582985909302548802
 Animation:
   m_ObjectHideFlags: 0
@@ -154,7 +154,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dae607cad1b21ec42b4ccc89505400b0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  healthPoint: 5
+  healthPoint: 10
   group: {fileID: 0}
 --- !u!58 &9005857671013161441
 CircleCollider2D:
@@ -184,5 +184,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d8cd1e0d29fa4645a072f6f139e4692, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  rayonDetection: 16
-  timeBeforeDespawn: 1
+  rayonDetection: 32
+  timeBeforeDespawn: 2
