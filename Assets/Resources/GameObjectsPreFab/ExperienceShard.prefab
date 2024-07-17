@@ -12,9 +12,11 @@ GameObject:
   - component: {fileID: 1359267437387371672}
   - component: {fileID: 3841046094145062050}
   - component: {fileID: 4546458846688714231}
+  - component: {fileID: 6293686929606091170}
+  - component: {fileID: -2643954115534005011}
   m_Layer: 0
   m_Name: ExperienceShard
-  m_TagString: Untagged
+  m_TagString: Consumable
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -99,9 +101,9 @@ CircleCollider2D:
   m_IsTrigger: 1
   m_UsedByEffector: 0
   m_UsedByComposite: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: -0.000000029802322, y: 0}
   serializedVersion: 2
-  m_Radius: 0.2
+  m_Radius: 0.3
 --- !u!50 &4546458846688714231
 Rigidbody2D:
   serializedVersion: 4
@@ -123,3 +125,31 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &6293686929606091170
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5041759943452020150}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56017ea9f12a1834aba87aaad39e3d79, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  leftForce: 3
+  pullForce: 4
+  maxSpeedForce: 6
+--- !u!114 &-2643954115534005011
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5041759943452020150}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fd2a7a7a3ad17cc46b736c89d80276c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  xpPoint: 1

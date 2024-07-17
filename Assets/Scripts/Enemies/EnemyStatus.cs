@@ -18,6 +18,7 @@ public class EnemyStatus : MonoBehaviour
     {
         if (healthPoint <= 0)
         {
+            group.getDrop().spawn(transform.position);
             Destroy(gameObject);
         }
     }
@@ -38,5 +39,6 @@ public class EnemyStatus : MonoBehaviour
     {
         this.group.substractEnemy(gameObject);
         EnemySpawn.enemies.Remove(gameObject);
+        
     }
 }

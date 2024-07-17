@@ -15,7 +15,7 @@ public class cursor : MonoBehaviour
     }
     void Start()
     {
-        //recupérer la caméra
+        //recupï¿½rer la camï¿½ra
         cam = GameObject.Find("Main Camera").GetComponent<Camera>();
 
 

@@ -34,11 +34,10 @@ public class CanonAim : MonoBehaviour
       
         if(closestEnemy != null )
         {
-            //transformer la position de l'objet cible en position relative à celle du canon
+            //transformer la position de l'objet cible en position relative ï¿½ celle du canon
             transform.up = (closestEnemy.transform.position-center.position);
             //transform.rotation += new Quaternion(0,0,180,0);
             enemyPos = closestEnemy.transform.position;
-            Debug.Log(closestEnemy.transform.position);
         }
     }
 

@@ -20,7 +20,7 @@ public class playerController : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-        //recupérer la caméra
+        //recupï¿½rer la camï¿½ra
         cam = GameObject.Find("Main Camera").GetComponent<Camera>();
 
         //recuperer le rigidbody
@@ -41,7 +41,7 @@ public class playerController : MonoBehaviour
         /*MoveTarget = new Vector2(MousePosition.x - this.transform.position.x , MousePosition.y - this.transform.position.y);
         MoveTarget.Normalize();*/
         moveTarget = new Vector3(Input.GetAxis("Horizontal"), Input.GetAxis("Vertical"), 0);
-
+        moveTarget.Normalize();
         moveInput = moveTarget != Vector3.zero;
 
         gameObject.GetComponent<Animator>().SetBool("moving", moveInput);

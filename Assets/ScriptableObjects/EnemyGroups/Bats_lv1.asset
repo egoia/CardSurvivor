@@ -14,6 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   bonusHealthPoint: 0
   maxSpawnedEnemies: 15
-  currentSpawnedEnemies: 15
+  currentSpawnedEnemies: 0
   spawningEnemyNumber: 1
   preFab: {fileID: 3582985909302548808, guid: c1a5d3c1da697494c9f0009eea37c1fe, type: 3}
+  drop:
+  - {fileID: 11400000, guid: e0f453837784dc44c8091928a7afe6f8, type: 2}
+  - {fileID: 11400000, guid: 115dd4a275347034f80fb324e43adf6f, type: 2}
+  dropRate: 1400000050000000
