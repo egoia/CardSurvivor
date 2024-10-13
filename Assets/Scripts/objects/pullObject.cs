@@ -3,7 +3,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class pullObject : MonoBehaviour
+public class PullObject : MonoBehaviour
 {
     public float leftForce;
     public float pullForce;
@@ -22,12 +22,9 @@ public class pullObject : MonoBehaviour
     void FixedUpdate()
     {
         float pullArea = player.GetComponent<PlayerStatus>().pullArea;
-        Vector2 dirVec = player.transform.position - transform.position;
-        float distance = dirVec.magnitude;
-        float forceBaseValue = (pullArea/distance) >= 0.5 ? (pullArea/distance):0;
-        forceBaseValue=Mathf.Clamp(forceBaseValue, 0, maxSpeedForce);
-        Vector2 left = new Vector2(-dirVec.normalized.y, dirVec.normalized.x);
-        Vector2 force = forceBaseValue*(dirVec.normalized*pullForce+left*leftForce);
-        rb2d.velocity = force;
+        PhysicsUtils.applyPullForce( player.transform, transform, rb2d, pullArea, maxSpeedForce, pullForce, leftForce);
+       
     }
+
+    
 }

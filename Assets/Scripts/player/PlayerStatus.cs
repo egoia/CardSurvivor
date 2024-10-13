@@ -7,12 +7,11 @@ using UnityEngine;
 public class PlayerStatus : MonoBehaviour
 {
     //tir
-    private Canon canon;
     public float cadence;
     public Transform canonEnd;
-    [SerializeField] public int canonStartDmg;
-    [SerializeField] public float canonStartKnockBack;
-    private float timer;
+    [SerializeField] public int bulletDmg;
+    [SerializeField] public float bulletKnockBack;
+    public int nb_projectile;
 
     //stats
     public float pullArea;
@@ -26,6 +25,7 @@ public class PlayerStatus : MonoBehaviour
     [SerializeField]int xpCap = 5;
     public List<LevelRange> rangeList = new List<LevelRange>();
     public int currentRangeIndex=0;
+    public GameObject levelUpScreen;
 
     public struct LevelRange{
         public int lvlEnd;
@@ -41,8 +41,7 @@ public class PlayerStatus : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-        canon = new NormalCanon(canonEnd, canonStartDmg, canonStartKnockBack);
-        timer = 0;
+       
         initLvlRange();
         this.currentHp=maxHp;
     }
@@ -50,12 +49,7 @@ public class PlayerStatus : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        timer += Time.deltaTime;
-        if (timer >= cadence)
-        {
-            canon.shoot();
-            timer= 0;   
-        }
+        
     }
 
     void initLvlRange(){
@@ -80,6 +74,9 @@ public class PlayerStatus : MonoBehaviour
         this.lvl++;
         xpCap+=rangeList[currentRangeIndex].xpStep;
         checklvlRange();
+        levelUpScreen.SetActive(true);
+        levelUpScreen.GetComponent<LevelUpScreen>().displayChoice();
+        Time.timeScale = 0f;
     }
 
     private void checklvlRange(){

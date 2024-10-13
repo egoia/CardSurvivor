@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 4546458846688714231}
   - component: {fileID: 6293686929606091170}
   - component: {fileID: -2643954115534005011}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: ExperienceShard
   m_TagString: Consumable
   m_Icon: {fileID: 0}

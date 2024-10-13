@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 928e15287a5970142b57e822086abc83, type: 3}
+  m_Name: Lightning Rain
+  m_EditorClassIdentifier: 
+  name: Lightning Rain
+  textEffect: 
+  cardPrefab: {fileID: 1839468625950657359, guid: c3dd240386667bb4a80e25b7f5c9f23e, type: 3}
+  cardArt: {fileID: -5810498918497149372, guid: 9199d08510c6b7f46a5a1fff05aafcf2, type: 3}
+  cardBackground: {fileID: 3758081424355264400, guid: 697830fabe20da741ac34afa7aebc5a0, type: 3}
+  visor: {fileID: -1601323022112611831, guid: 1019bb5c4f204414995826ec2230ff6b, type: 3}
+  cardEffect: {fileID: 11400000, guid: b8e195919a7224a449513d2505076169, type: 2}
+  firstLVL: {fileID: 11400000, guid: b8e195919a7224a449513d2505076169, type: 2}

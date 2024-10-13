@@ -25,8 +25,12 @@ public class cursor : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        this.transform.position = cam.ScreenToWorldPoint(Input.mousePosition)+Vector3.forward;
-        //this.transform.up = PlayerController.getMoveTarget();
-        UnityEngine.Cursor.visible = false;
+        Vector3 screenPos = Input.mousePosition;
+        if (!(screenPos.x < 0 || screenPos.y < 0 || screenPos.x > Screen.width || screenPos.y > Screen.height))
+        // si la souris n'est pas dans l'écran on ne fait rien pour ne pas casser la pixel perfect cam
+        {
+            this.transform.position = cam.ScreenToWorldPoint(Input.mousePosition)+Vector3.forward;
+            //this.transform.up = PlayerController.getMoveTarget();
+        }
     }
 }

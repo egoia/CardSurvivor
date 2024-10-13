@@ -45,8 +45,7 @@ public class EnemyMovement : MonoBehaviour
         }
         else
         {
-            Vector2 speedDiff = new Vector2(maxSpeed*target.x,maxSpeed*target.y)-rb2d.velocity;
-            rb2d.AddForce(speedDiff * accelerationRate,ForceMode2D.Force);
+            PhysicsUtils.applyForceToSpeed(maxSpeed, target, rb2d, accelerationRate);
             //this.transform.position = Vector2.MoveTowards(this.transform.position, player.transform.position, speed*Time.deltaTime);
 
         }
@@ -64,7 +63,7 @@ public class EnemyMovement : MonoBehaviour
                 isKnockBack = false;
                 return;
             }
-            //on normalize car vecteur pas toujours normalisé
+            //on normalize car vecteur pas toujours normalisï¿½
             Vector2 knockbackForce = knockbackPush-(Vector2)target.normalized*(knockBackResistance*-1);
             rb2d.AddForce(knockbackForce, ForceMode2D.Impulse); 
         }

@@ -95,7 +95,7 @@ ScriptedImporter:
     addSortingGroup: 1
     addShadowCasters: 0
   importFileNodeState: 1
-  platformSettingsDirtyTick: 638455044446177616
+  platformSettingsDirtyTick: 638607857649734498
   textureAssetName: 
   singleSpriteImportData:
   - name: 
@@ -542,8 +542,8 @@ ScriptedImporter:
     uvTransform: {x: 0, y: 0}
   - name: SurvivorAssets_20
     originalName: 
-    pivot: {x: 0.5, y: 0.5}
-    alignment: 0
+    pivot: {x: 0.35420504, y: 0.9267079}
+    alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     rect:
       serializedVersion: 2
